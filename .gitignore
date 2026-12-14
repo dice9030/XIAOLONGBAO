@@ -1,0 +1,15 @@
+# dependencias y builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env*
+__pycache__/
+*.log
+
+# material de trabajo (fotogramas del video de referencia y capturas de control)
+docs/frames/
+docs/contact.jpg
+docs/chk-*.jpg
+*.mp4
+.DS_Store

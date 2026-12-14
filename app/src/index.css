@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "./styles/wok.css";
+
+/* Tokens de Tailwind v4 (también utilizables como utilidades: bg-wf-crimson, font-cond...) */
+@theme {
+  --color-wf-ink: #1A1A1A;
+  --color-wf-muted: #5C5552;
+  --color-wf-wine: #801936;
+  --color-wf-wine-d: #56041A;
+  --color-wf-pill: #732233;
+  --color-wf-crimson: #B31140;
+  --color-wf-red-t: #7C0734;
+  --color-wf-poster: #B2113D;
+  --color-wf-beige: #E5C8A6;
+  --color-wf-tray: #CBA590;
+  --color-wf-cream: #F1E7DB;
+  --color-wf-yellow: #FFC21A;
+  --color-wf-orange: #FF5A1F;
+  --font-cond: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-wide: 'Archivo Black', 'Arial Black', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-it: 'Fraunces', Georgia, serif;
+  --font-brush: 'Caveat Brush', 'Fraunces', cursive;
+  --font-cn: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --ease-wf: cubic-bezier(.22, 1, .36, 1);
+  --ease-wf-io: cubic-bezier(.65, 0, .35, 1);
+}

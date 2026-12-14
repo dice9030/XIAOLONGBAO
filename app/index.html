@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Wok &amp; Fuego · Cocina china y bar de cócteles en Lima</title>
+    <meta name="description" content="Wok &amp; Fuego: cocina china contemporánea al fuego del wok y bar de cócteles en Lima. Dim sum, tofu mapo, bao de panceta y cócteles de autor. Arma tu mesa y reserva en línea." />
+    <meta name="theme-color" content="#56041A" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <!-- Open Graph: usar URLs absolutas cuando haya dominio -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:site_name" content="Wok &amp; Fuego" />
+    <meta property="og:title" content="Wok &amp; Fuego · Bar y Cocina" />
+    <meta property="og:description" content="Cocina china al fuego del wok y bar de cócteles en Lima. Reserva tu mesa." />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:image" content="%BASE_URL%img/promo-special.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1500" />
+    <meta property="og:image:alt" content="Cartel del especial de hoy: menú de fuego de Wok &amp; Fuego" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Caveat+Brush&family=Fraunces:ital,opsz,wght@1,9..144,600;1,9..144,800&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&display=swap&text=%E8%8F%9C%E5%8D%95%E9%93%81%E9%94%85%E9%9D%A2%E9%A5%AD%E9%85%92%E8%8C%B6%E7%83%A7%E7%83%A4%E7%82%B9%E5%BF%83%E4%B9%A6%E8%B0%A2%E7%81%AB%E9%A6%99" />
+    <link rel="preload" as="image" href="%BASE_URL%img/disc-bg.webp" fetchpriority="high" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Wok & Fuego · Bar y Cocina",
+        "description": "Cocina china contemporánea al fuego del wok y bar de cócteles en Lima.",
+        "servesCuisine": ["China", "Dim sum", "Cócteles"],
+        "priceRange": "S/ 16 – S/ 119",
+        "currenciesAccepted": "PEN",
+        "acceptsReservations": "True",
+        "telephone": "+51 9XX XXX XXX",
+        "email": "hola@wokyfuego.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Grau 000",
+          "addressLocality": "Barranco, Lima",
+          "postalCode": "15063",
+          "addressCountry": "PE"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "18:30", "closes": "01:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "18:30", "closes": "02:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "17:00", "closes": "01:00" }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>Wok &amp; Fuego · Cocina china y bar de cócteles en Barranco, Lima. Activa JavaScript para ver la carta y reservar, o escríbenos por WhatsApp.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
